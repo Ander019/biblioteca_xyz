@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biblioteca XYZ - Usuario</title>
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">Biblioteca XYZ - Usuario</div>
+                <nav>
+                    <ul>
+                        <li><a href="#" class="nav-link" data-section="home">Inicio</a></li>
+                        <li><a href="#" class="nav-link" data-section="books">Libros</a></li>
+                        <li><a href="#" class="nav-link" data-section="loans">Mis Préstamos</a></li>
+                    </ul>
+                </nav>
+                <div class="user-info">
+                    <span id="user-name"></span>
+                    <button class="btn btn-danger" id="logout-btn">Cerrar Sesión</button>
+                </div>
+            </div>
+        </div>
+    </header>
+    
+    <main class="container">
+        <!-- Mismo contenido que antes para usuario -->
+        <div id="home" class="section active">
+            <h1>Bienvenido Usuario</h1>
+            <p>Explora nuestra colección de libros.</p>
+            <div class="book-grid" id="featured-books"></div>
+        </div>
+        
+        <div id="books" class="section">
+            <h1>Catálogo de Libros</h1>
+            <div class="book-grid" id="books-grid"></div>
+        </div>
+        
+        <div id="loans" class="section">
+            <h1>Mis Préstamos</h1>
+            <div id="loans-list"></div>
+        </div>
+    </main>
+
+    <script src="/js/config.js"></script>
+    <script src="js/app_usuario.js"></script>
+</body>
+</html>
